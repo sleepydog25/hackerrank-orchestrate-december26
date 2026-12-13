@@ -1,0 +1,22 @@
+# Local competition artifacts; do not commit
+/log.txt
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/submission-stage/
+/code/traces/
+/code/evaluation/*.jsonl
+/sample-generated.csv
+*.pyc
+__pycache__/
+.venv/
+.env
+/code/evaluation/*_run/
+/code/evaluation/phase3_baseline/
+/code/evaluation/phase3_integrated/
+/code/evaluation/phase3b_draft/
+/code/evaluation/phase4_*/
+/code/evaluation/phase*/
+/code/evaluation/dataset_before.json

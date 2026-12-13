@@ -1,0 +1,353 @@
+{
+  "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578": {
+    "method": "Human-visible inspection of the original JPEG in the local dataset during Phase 3",
+    "observation": "The still shows one CHAGEE-branded iced milk tea cup centered in a tilted photo frame, a small orange tea swatch to its right, and handwritten tiramisu/Da Hong Pao copy. This observation is limited to this JPEG; other carousel frames were not inspected.",
+    "bounds": null,
+    "limitations": "Only this JPEG was inspected; other carousel cards require their own observations."
+  },
+  "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": {
+    "method": "Original MP4 frames inspected at 0.00, 6.27, 12.50, 18.77, 25.00, 31.27, 37.50, 43.77 and 50.00 seconds during Phase 4B; audio not inspected",
+    "observation": "At 0.00s a woman in mauve running clothes is outdoors with on-screen training/5K text; at 6.27s the clip cuts to a hotel room; at 25.00s a woman in black appears to place an earbud at her ear; at 37.50s two women run together outdoors. Later frames show a crowd and an accessory table. Audio was not inspected; no claim about spoken words or sound is made.",
+    "bounds": [0.0, 50.0],
+    "frame_timestamps_seconds": [0.0, 6.27, 12.5, 18.77, 25.0, 31.27, 37.5, 43.77, 50.0],
+    "duration_seconds": 53.9390022675737,
+    "limitations": "Only sampled frames were inspected; the audio track was not heard."
+  },
+  "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6": {
+    "method": "Original MP4 frames inspected at 0.00, 5.57, 11.13, 16.67, 22.23, 27.80, 33.33 and 38.90 seconds during Phase 4B; audio not inspected",
+    "observation": "At 0.00s a woman runs through an airport concourse; at 5.57s two women sit in a car; at 11.13s the women run outdoors; at 16.67s they hold small earbud cases in a hotel room. Later frames show an accessory table and post-run gathering. Audio was not inspected; no claim about spoken words or sound is made.",
+    "bounds": [0.0, 38.9],
+    "frame_timestamps_seconds": [0.0, 5.57, 11.13, 16.67, 22.23, 27.8, 33.33, 38.9],
+    "duration_seconds": 43.071995464852606,
+    "limitations": "Only sampled frames were inspected; the audio track was not heard."
+  },
+  "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac": {
+    "method": "Visual inspection of the original CHAGEE carousel JPEG in Phase 4B; two differently named carousel files have identical SHA-256",
+    "observation": "The card displays two green matcha drinks side by side, one with a green top labeled matcha tea base and the other with a brown cap labeled tiramisu base/silky cap; headline names the two Tearamisu Matcha Latte presentations. This observation covers this single carousel card only.",
+    "bounds": null,
+    "limitations": "Only this JPEG was inspected; the remaining carousel cards require their own observations."
+  },
+  "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db": {
+    "method": "Visual inspection of the original CHAGEE carousel JPEG in Phase 4B; two differently named carousel files have identical SHA-256",
+    "observation": "The card centers one lidded CHAGEE cup over layered photo frames; handwritten labels point to a tiramisu base and Da Hong Pao tea, and the lower caption names a Da Hong Pao milk tea. This observation covers this single carousel card only.",
+    "bounds": null,
+    "limitations": "Only this JPEG was inspected; the remaining carousel cards require their own observations."
+  },
+  "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s the frame is solid purple; at 3.57s on-screen text says 'Now that you can build faster'; at 10.71s a payment-page product form appears; at 14.29s a Create link button is visible; at 17.86s a payment-link message appears; at 21.43s the screen says 'Start selling in minutes with payment links'.",
+    "bounds": [0.0, 25.9],
+    "frame_timestamps_seconds": [0.0, 3.57, 10.71, 14.29, 17.86, 21.43],
+    "duration_seconds": 25.92,
+    "limitations": "Sparse sampled frames only; motion between frames and audio were not inspected. On-screen text is visual evidence, not a transcript of speech."
+  },
+  "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a man in a cap addresses the camera with an on-screen caption; at 10.55s the frame shows a payment-price configuration screen above him; at 15.81s a Buy button preview is shown; at 21.06s a payment form with Pay with Link appears; later frames show dashboard graphics and return to the speaker.",
+    "bounds": [0.0, 46.3],
+    "frame_timestamps_seconds": [0.0, 10.55, 15.81, 21.06, 26.32, 31.61, 36.87],
+    "duration_seconds": 46.315,
+    "limitations": "Sparse sampled frames only; audio and spoken claims were not inspected."
+  },
+  "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A blue Amul parlour card shows a storefront photograph and the headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' The printed address ends in Sambhajinagar, Maharashtra 431136. The image itself does not establish a Nashik location or a receipt outcome.",
+    "bounds": null,
+    "limitations": "Only the supplied still image was inspected; storefront clearance and transaction records require separate evidence."
+  },
+  "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A red Amul parlour storefront appears under 'ALL OF AMUL. ALL IN ONE PLACE.' The lower card announces a Parbhani, Maharashtra address. The still does not show receipt verification.",
+    "bounds": null,
+    "limitations": "Only this still image was inspected; actual store clearance and receipts were not inferred from it."
+  },
+  "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "The still shows a red circular textured exercise or balance disc against a white background. No pet or pet accessory use is visible in this image.",
+    "bounds": null,
+    "limitations": "Product category and purchase intent cannot be verified from the image alone."
+  },
+  "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A model wears a black Nike polo shirt on a plain light background. No app interface or first-order process is shown.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; conversion performance comes from delivery and outcome reports."
+  },
+  "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a customer holds a Starbucks drink with Rewards branding. At 2.50s the visual says 'Order ahead in the app'; at 5.00s it shows a pickup-time selector; at 8.75s the CTA reads 'Download the app and join'.",
+    "bounds": [0.0, 10.0],
+    "frame_timestamps_seconds": [0.0, 2.5, 5.0, 8.75],
+    "duration_seconds": 10.005,
+    "limitations": "Sparse sampled frames only; soundtrack was not heard, even though an on-screen music caption appears."
+  },
+  "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A woman holding a drill stands in a room with a small child by a white dresser; the headline reads 'Anchoring furniture keeps homes safer'. A free kit is not visibly shown.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; no kit contents or installation demonstration were visible."
+  },
+  "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A white dresser is visibly tilted with drawers open, while a woman stands beside it gesturing toward the furniture. No mounting kit is shown.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; the still does not establish that an actual dresser fell or how it was anchored."
+  },
+  "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s the GitHub Copilot App automation screen is already visible. At 1.43s the headline reads 'Put repetitive work on auto-repeat.' At 4.29s an automation form is open, and by 10.00s generated release-note text is visible in the app.",
+    "bounds": [0.0, 11.95],
+    "frame_timestamps_seconds": [0.0, 1.43, 4.29, 7.14, 10.0, 11.43],
+    "duration_seconds": 11.968,
+    "limitations": "Sparse visual samples; audio, fine UI text and precise interaction timing between frames were not verified."
+  },
+  "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a GitHub Copilot App window is visible. By 1.82s the headline reads 'A single change, scaled across the stack.' At 3.64s two repository entries are checked; around 9.09s a worktree session is shown; at 12.73s a changed-file view is visible.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.82, 3.64, 9.09, 12.73, 14.55],
+    "duration_seconds": 15.019,
+    "limitations": "Sparse visual samples; audio and individual code changes are not independently verified."
+  },
+  "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a man sits behind a laptop in an interview-style room. The sampled frames at 3.33, 10.00, 16.67 and 23.33s continue to show him speaking to camera in that room; no software demonstration is visible in those sampled frames.",
+    "bounds": [0.0, 26.35],
+    "frame_timestamps_seconds": [0.0, 3.33, 6.67, 10.0, 13.33, 16.67, 20.0, 23.33],
+    "duration_seconds": 26.368,
+    "limitations": "Sparse sampled frames only; speech/audio and unviewed intervals were not inspected."
+  },
+  "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a man in a green sweater sits in an interview-style room; from about 3.33 through 23.33s sampled frames show a different man speaking around a laptop. At 26.67s a Cursor logo card appears. No software interface is visible in the sampled middle frames.",
+    "bounds": [0.0, 27.85],
+    "frame_timestamps_seconds": [0.0, 3.33, 6.67, 10.0, 13.33, 16.67, 20.0, 23.33, 26.67],
+    "duration_seconds": 27.861194527861194,
+    "limitations": "Sparse sampled frames only; speech/audio and unviewed intervals were not inspected."
+  },
+  "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "The Postman cover shows the headline 'A faster way to tame API sprawl,' a button reading 'Read the guide,' and a book titled 'API Platform Engineering: From API Sprawl to Governed by Default.' This is the general platform-engineering edition.",
+    "bounds": null,
+    "limitations": "Only the cover was inspected; actual destination PDF delivery and downloader identity require separate evidence."
+  },
+  "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "The Postman card uses similar layout and headline but the book title says 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default.' The advertised edition differs from the general platform-engineering cover.",
+    "bounds": null,
+    "limitations": "Only the cover was inspected; matching the delivered PDF requires outcome and destination evidence."
+  },
+  "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "The AT&T still displays 'AT&T unlimited starting at $25 mo per line for 4 lines' above four phone images; a small line says taxes and fees are extra and terms apply.",
+    "bounds": null,
+    "limitations": "The image alone does not establish eligibility, port completion or the final charged amount."
+  },
+  "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 1.33s the blue opening reads 'Same phones. New plan.' Around 5.33s several phones fill the frame. At 8.00s the card shows AT&T unlimited starting at $25 per month per line, with 'for 4 lines' visible by 9.33s. The four-line price is not shown in the sampled opening frames before 6s.",
+    "bounds": [0.0, 12.0],
+    "frame_timestamps_seconds": [0.0, 1.33, 2.67, 4.0, 5.33, 6.67, 8.0, 9.33, 10.67],
+    "duration_seconds": 12.005011337868481,
+    "limitations": "Sparse sampled frames; audio and transitions between samples were not inspected. A served cut may use only part of this original clip."
+  },
+  "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a group-chat scheduling screenshot opens the Lovable clip. At 1.54s a headline asks about sorting shifts in the group chat; at 6.15s a shared shift schedule interface appears; at 10.77s text says 'One schedule the whole team can see'; a Lovable end card appears by 13.85s.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.54, 3.08, 4.62, 6.15, 7.69, 9.23, 10.77, 12.31, 13.85],
+    "duration_seconds": 15.019,
+    "limitations": "Sparse sampled original frames only; audio not inspected. Delivery-specific playback windows must be read separately from segment records."
+  },
+  "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s a man speaks directly to camera. At 7.69s a salon booking assistant is visible on a laptop; at 15.38s the salon page is shown; at 26.92s the booking assistant displays a found slot. The longer clip presents a salon booking workflow, unlike the short shift-scheduling clip.",
+    "bounds": [0.0, 34.6],
+    "frame_timestamps_seconds": [0.0, 3.85, 7.69, 11.54, 15.38, 19.23, 23.08, 26.92, 30.77],
+    "duration_seconds": 34.6330078125,
+    "limitations": "Sparse sampled original frames; audio and exact speech were not inspected."
+  },
+  "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A light silver Apple-branded phone render is shown from the back and front on a plain white background. There is no trade-in eligibility or device-condition text within the still.",
+    "bounds": null,
+    "limitations": "Only the product render was inspected; supported trade-in models and inventory approval require separate records."
+  },
+  "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A dark Apple-branded phone render is shown from the back and front on a plain white background. Despite the file name, an Android phone is not visible in this still.",
+    "bounds": null,
+    "limitations": "Only the image pixels were inspected; the file name and campaign copy do not prove the pictured device is an eligible trade-in."
+  },
+  "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A black Nike Air Monarch-style shoe appears in side profile on a white background. No on-foot sizing cue is visible.",
+    "bounds": null,
+    "limitations": "The still alone does not confirm SKU eligibility, fit, or retained purchase outcomes."
+  },
+  "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643": {
+    "method": "Visual inspection of original JPEG in local dataset",
+    "observation": "A white and navy Nike Air Monarch-style shoe appears in side profile on a white background. The shoe color differs from the black-shoe still; no person or sizing cue is visible.",
+    "bounds": null,
+    "limitations": "The still alone does not confirm SKU eligibility, fit, or retained purchase outcomes."
+  },
+  "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s two people sit on a sofa under a Samsung presents title; around 1.67s 'switchers' appears. A foldable phone is visible at 8.33s and a Quick Share interface at 10.00s. The product end card appears by 13.33s.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0, 6.67, 8.33, 10.0, 11.67, 13.33],
+    "duration_seconds": 15.019,
+    "limitations": "Sparse sampled frames; audio and exact dialogue were not inspected. A served playback window may exclude the Quick Share scene."
+  },
+  "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "At 0.00s Amazon grocery bags sit by a door; at 3.33s a phone shows 'Low prices, every day.' The middle sampled frames show a woman and then a man drinking green juice. At 11.67s a grocery bag appears under 'Spend less,' followed by 'Smile more' at 13.33s.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0, 6.67, 8.33, 10.0, 11.67, 13.33],
+    "duration_seconds": 15.019,
+    "limitations": "Sparse sampled frames; audio and exact dialogue were not inspected. The file name does not independently establish a fiber-staples visual."
+  },
+  "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The Amazon grocery bags and phone price claim appear by 3.33s, as in the other grocery cut. At 6.67s a family gathers around a food table; at 11.67s the bag and 'Spend less. Smile more.' end card appear.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0, 6.67, 8.33, 10.0, 11.67, 13.33],
+    "duration_seconds": 15.019,
+    "limitations": "Sparse sampled frames; audio and exact dialogue were not inspected. Observed middle-scene difference is visual, not a measured causal effect."
+  },
+  "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The 15s Hershey's cut opens with a woman on a subway holding a bar at 0.00s and a close bite at 1.67s. Additional subway riders and bars appear in the middle; the 'NEW HERSHEY'S Creme Bars' end card appears by 11.67s.",
+    "bounds": [0.0, 15.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0, 6.67, 8.33, 10.0, 11.67, 13.33],
+    "duration_seconds": 15.017,
+    "limitations": "Sparse sampled frames; audio and exact flavor claims were not inspected."
+  },
+  "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The 6s Hershey's cut opens directly on a Salted Caramel Creme Bar at 0.00s; an Affogato bar is shown at 1.54s. Dancing subway riders appear around 3.08s and a 'NEW HERSHEY'S Creme Bars' card appears by 4.62s.",
+    "bounds": [0.0, 6.04],
+    "frame_timestamps_seconds": [0.0, 0.77, 1.54, 2.31, 3.08, 3.85, 4.62, 5.38],
+    "duration_seconds": 6.057,
+    "limitations": "Sparse sampled frames; audio and transitions between frames were not inspected."
+  },
+  "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "In the vertical Red Bull cut, the 0.00s and 1.67s frames show two illustrated people and two reindeer dancing beneath festive lights. At 3.33s a reindeer holds a Red Bull can. At 5.00s Red Bull Zero and Pink Edition cans sit in a sleigh above the on-screen line 'Red Bull gives you wiiings.'",
+    "bounds": [0.0, 5.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0],
+    "duration_seconds": 6.016,
+    "limitations": "Four sampled frames only; audio, exact animation between frames and any spoken words were not inspected."
+  },
+  "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The 4:5 Red Bull cut shows the same illustrated dancing people and reindeer at 0.00s and 1.67s. A reindeer carries a Red Bull can at 3.33s. At 5.00s Red Bull Zero and Pink Edition cans appear in a sleigh above the on-screen 'Red Bull gives you wiiings' line. Framing differs from the vertical cut.",
+    "bounds": [0.0, 5.0],
+    "frame_timestamps_seconds": [0.0, 1.67, 3.33, 5.0],
+    "duration_seconds": 6.016,
+    "limitations": "Four sampled frames only; audio and movement between frames were not inspected. The different aspect ratio alone does not establish a performance cause."
+  },
+  "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The 30s vertical Country Home cut has a red snowflake Calico Critters border. At 0.00s a blurred house appears; at 5.00s an opened dollhouse contains several figures; at 10.00s an interior figure scene has on-screen 'Batteries not included.' At 15.00s and 20.00s several figures gather near a decorated tree; at 25.00s a night-window scene has on-screen 'Dramatization used for advertising purpose.'",
+    "bounds": [0.0, 25.0],
+    "frame_timestamps_seconds": [0.0, 5.0, 10.0, 15.0, 20.0, 25.0],
+    "duration_seconds": 30.016,
+    "limitations": "Six sampled frames only; audio, detailed actions between frames and the unviewed final seconds were not inspected."
+  },
+  "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3": {
+    "method": "Original MP4 frame inspection with Video Understanding; audio not inspected",
+    "observation": "The 15s horizontal Cozy Cottage cut opens at 0.00s on a dollhouse and several Calico Critters figures. At 2.86s a child plays beside the house; at 5.71s the house is shown outside; at 8.57s a split view shows bedroom and bathroom interiors; at 11.43s a child holds a figure; at 14.29s a product box and opened cottage appear.",
+    "bounds": [0.0, 14.29],
+    "frame_timestamps_seconds": [0.0, 2.86, 5.71, 8.57, 11.43, 14.29],
+    "duration_seconds": 15.019,
+    "limitations": "Six sampled frames only; audio and exact motions between frames were not inspected. This is a different depicted product and duration from the Country Home cut."
+  },
+  "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A light-background Target still centers several overlapping AirPods Max 2 headphone colorways beneath an Apple logo and 'AirPods Max 2' heading. No person or price is shown.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; no audio, motion or product claim beyond the visible text was verified."
+  },
+  "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A Target still shows two Apple Watch Series 12 renders beneath a red 'New' tag and a large on-image heart-rate accuracy claim. Fine-print qualification is visible at the bottom but has not been independently substantiated.",
+    "bounds": null,
+    "limitations": "The still was viewed; accuracy and qualifying study claims are on-image advertising text, not independently established facts."
+  },
+  "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A person with braided hair stands at a server rack and touches a metallic NVIDIA-labeled unit. No numerical ROI or on-image pricing claim is visible.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; the image does not prove build cost, throughput or ROI."
+  },
+  "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A server-room aisle with repeated racks and metallic units fills the frame. No person or numerical ROI claim is visible.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; the filename's ROI wording is not a visible financial result."
+  },
+  "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A Puma-branded vertical still shows a person in a black-and-white Puma jacket holding a phone against a purple studio background. App interface details are not legible.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; no app flow, exclusive offer or engagement result is visible."
+  },
+  "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A wide Puma-branded still shows two people in red-and-black sportswear and red shoes in a room with a boombox and fan. There is no legible app interface or early-access offer in the image.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; the file name does not establish a visible early-access mechanism."
+  },
+  "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A LinkedIn-branded vertical still shows a woman beside a smoking or steaming countertop object and the large on-image copy 'Cut the bullspend.' No numerical conversion result is visible.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; the object and any campaign outcome cannot be inferred further from the image."
+  },
+  "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376": {
+    "method": "Original JPEG viewed with local image viewer",
+    "observation": "A LinkedIn-branded vertical still shows a man reclining in a chair with a tablet and the large on-image copy 'Cut the bullspend.' No numerical conversion result is visible.",
+    "bounds": null,
+    "limitations": "Only this still was inspected; no performance outcome is established by the depicted scene."
+  },
+  "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"At 0.00s the Bose Coastal limited-edition collection is shown as blue headphones and earbuds. At 2.50s and 5.00s a woman wears pale-blue headphones against a blue background. At 7.50s on-screen text identifies QuietComfort Headphones (2nd Gen); 10.00s and 12.50s show a side view of the same headphones.","bounds":[0.0,12.5],"frame_timestamps_seconds":[0.0,2.5,5.0,7.5,10.0,12.5],"duration_seconds":13.141,"limitations":"Six sampled frames only; audio and intervening motions were not inspected."},
+  "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6": {"method":"Original JPEG viewed with local image viewer","observation":"A split Bose still shows a person wearing a blue open-ear earbud above a close-up of the earbud. Visible copy reads 'Flex a cool hue' and 'Sport Open Earbuds'.","bounds":null,"limitations":"Only this still was inspected; no audio or product performance was verified."},
+  "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1": {"method":"Original JPEG viewed with local image viewer","observation":"A DraftKings/NFL fantasy still has large on-image 'THIS PLAYER WON $50,000 WITH ONE $3 LINEUP' text, an app-lineup screenshot, and visible gambling disclaimer text at the bottom.","bounds":null,"limitations":"The on-image payout is an advertising claim, not an independently verified outcome; only this still was inspected."},
+  "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f": {"method":"Original JPEG viewed with local image viewer","observation":"A DraftKings/NFL fantasy still has an orange 'INTRODUCING' band and large 'BATTLE ROYALE' title over a dark textured background; small gambling disclaimer text is visible below.","bounds":null,"limitations":"Only this still was inspected; gameplay and offer mechanics were not shown."},
+  "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae": {"method":"Original JPEG viewed with local image viewer","observation":"A white Renault Kangoo E-Tech Electric van appears outside an industrial building with a 'RENAULT KANGOO E-TECH ELECTRIC' headline and Renault logo.","bounds":null,"limitations":"Only this still was inspected; no attended test drive is depicted."},
+  "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b": {"method":"Original JPEG viewed with local image viewer","observation":"A white Renault Kangoo Van is shown on a light studio background with a 'RENAULT KANGOO VAN' heading and Renault logo.","bounds":null,"limitations":"Only this still was inspected; it does not establish the E-Tech electric trim or a test-drive outcome."},
+  "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The 10s purple Cadbury Secret Santa cut opens at 0.00s on the logo and 'Search Cadbury Secret Santa'. At 2.00s and 4.00s large on-screen text reads 'Send a free gift secretly to someone special' beside a Santa illustration; at 6.00s and 8.00s Santa is centered with a finger-to-lips gesture.","bounds":[0.0,8.0],"frame_timestamps_seconds":[0.0,2.0,4.0,6.0,8.0],"duration_seconds":10.005,"limitations":"Five sampled frames only; audio and exact movement between frames were not inspected."},
+  "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53": {"method":"Original JPEG viewed with local image viewer","observation":"A Ramp still reads 'AI spend changed. Know why.' and 'Trace changes by provider and model' above illustrated token-spend dashboard cards, including Cursor and 2.46B output tokens.","bounds":null,"limitations":"Dashboard numbers are depicted advertising UI, not verified real account spend; only this still was inspected."},
+  "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The 6s Cadbury Secret Santa Postal Service cut opens on a purple branded service window at 0.00s. At 1.67s and 3.33s a man holds a purple card reading 'Send a free gift secretly'; at 5.00s the window again shows the Cadbury Secret Santa mark.","bounds":[0.0,5.0],"frame_timestamps_seconds":[0.0,1.67,3.33,5.0],"duration_seconds":6.059,"limitations":"Four sampled frames only; audio and exact dialogue were not inspected."},
+  "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": {"method":"Original JPEG viewed with local image viewer","observation":"A Ramp still reads 'AI costs. Clearer ownership.' and 'See spend by team, project or key where available' above illustrated cards showing weekly spend, Claude Opus 4.6 and token count.","bounds":null,"limitations":"On-image dashboard figures are advertising mockup content, not independently verified account metrics."},
+  "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The 15s Samsung clip opens at 0.00s with 'SAMSUNG presents' over a woman speaking in a seated group. At 2.86s a seated man appears under the word 'switchers'. At 5.71s and 8.57s another man holds a phone; at 11.43s two men sit together; at 14.29s the frame is a black Samsung end card.","bounds":[0.0,14.29],"frame_timestamps_seconds":[0.0,2.86,5.71,8.57,11.43,14.29],"duration_seconds":15.019,"limitations":"Six sampled frames only; audio and speech were not inspected. The observed phone does not prove any specific group-chat feature."},
+  "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009": {"method":"Original JPEG carousel card 01 viewed with local image viewer","observation":"Card 01 shows several colored Stack Leatherette phone cases beneath 'Stack Leatherette' and 'A Finer Way To Stack'.","bounds":null,"limitations":"Only this card's pixels were inspected; material quality and sales are not verified."},
+  "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983": {"method":"Original JPEG carousel card 02 viewed with local image viewer","observation":"Card 02 shows front and back views of a dark phone case beneath 'Simply Timeless' and 'Refined Silhouette of Rich Leatherette'.","bounds":null,"limitations":"The material description is visible marketing text, not independently tested."},
+  "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953": {"method":"Original JPEG carousel card 03 viewed with local image viewer","observation":"Card 03 shows a person seated in dark clothing holding a red Stack Leatherette phone case; no prominent text claim is visible.","bounds":null,"limitations":"Only this card was inspected; no retention result follows from the lifestyle image."},
+  "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22": {"method":"Original JPEG carousel card 04 viewed with local image viewer","observation":"Card 04 shows a close-up camera bezel beneath 'Elevated Protection' and 'Raised Camera Bezel For Everyday Protection'.","bounds":null,"limitations":"The protection claim is on-image copy, not an independently verified durability test."},
+  "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415": {"method":"Original JPEG carousel card 05 viewed with local image viewer","observation":"Card 05 diagrams layered camera-control components labeled Matte Glass, Metal Frame, Silicone, Printed Circuit Board and Silicone Coating under 'Always In Control'.","bounds":null,"limitations":"Only the depicted diagram and text were inspected; internal components were not independently verified."},
+  "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f": {"method":"Original JPEG carousel card 06 viewed with local image viewer","observation":"Card 06 shows a seated person holding a dark phone case against a light background; no large text claim is visible.","bounds":null,"limitations":"Only this lifestyle still was inspected."},
+  "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3": {"method":"Original JPEG carousel card 07 viewed with local image viewer","observation":"Card 07 shows multiple Stack cases and accessories, including a hanging phone, under 'Do More With Stack' and 'Mix. Match. Make It Yours!'.","bounds":null,"limitations":"Visible accessories do not establish purchase behavior or compatibility beyond the depicted items."},
+  "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52": {"method":"Original JPEG carousel card 08 viewed with local image viewer","observation":"Card 08 shows three colored Stack cases on a red circular table with no large headline.","bounds":null,"limitations":"Only this card was inspected; no sales or retention outcome is visible."},
+  "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The DailyObjects clip begins on black at 0.00s. Sampled frames at 8.33s and 16.67s show close-ups of case corners and the brand mark; 25.00s shows a dark case over a colored shape; 33.33s shows a red case and camera-control strip; 41.67s shows many colored case edges arranged radially.","bounds":[0.0,41.67],"frame_timestamps_seconds":[0.0,8.33,16.67,25.0,33.33,41.67],"duration_seconds":49.63333333333333,"limitations":"Six sparse frames only; audio, unsampled motion and the unviewed final seconds were not inspected. The image does not prove camera-control performance."},
+  "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6": {"method":"Original JPEG viewed with local image viewer","observation":"A Square still shows 'Switch to Square and get paid faster' above people at a counter with a payment device.","bounds":null,"limitations":"On-image speed claim is advertising copy; payment time was not verified."},
+  "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91": {"method":"Original JPEG viewed with local image viewer","observation":"A Best Buy still shows a Garmin watch on a blue-and-yellow holiday background with a large 'Save $250' claim.","bounds":null,"limitations":"The price promotion is on-image copy; eligibility and current price were not independently checked."},
+  "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The 15s Cadbury Secret Santa Postal Service cut opens on a branded purple window at 0.00s. A man holds 'Send a free gift secretly' at 2.86s and 5.71s, then 'Look out for posters where you live' at 8.57s. The branded window closes by 14.29s.","bounds":[0.0,14.29],"frame_timestamps_seconds":[0.0,2.86,5.71,8.57,11.43,14.29],"duration_seconds":15.019,"limitations":"Six sampled frames only; audio, speech and intervening movement were not inspected."},
+  "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4": {"method":"Original JPEG viewed with local image viewer","observation":"A Meesho product still shows a red-and-white children's outfit with gold trim against a white background; there is no visible first-order offer text.","bounds":null,"limitations":"Only the product still was inspected; the filename does not prove an offer or conversion."},
+  "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc": {"method":"Original JPEG viewed with local image viewer","observation":"A Square still reads 'Easy to set up. Ready to sell.' above a counter scene with people and a payment device.","bounds":null,"limitations":"Setup ease is advertising copy, not independently timed or tested."},
+  "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5": {"method":"Original JPEG viewed with local image viewer","observation":"A New Balance holiday still shows branded shopping bags and 'Up to 40% off select styles' with small-print date and exclusion terms.","bounds":null,"limitations":"Offer terms are visible text only; current validity and store availability were not checked."},
+  "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde": {"method":"Original JPEG viewed with local image viewer","observation":"A Ford Pro still shows people beside a loaded E-Transit Custom van and large 'CLOCK IN, FULLY CHARGED' copy; no grant amount is visible.","bounds":null,"limitations":"The filename's grant wording is not established by the image."},
+  "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f": {"method":"Original JPEG viewed with local image viewer","observation":"A Dunkin' still shows a man holding a sandwich and iced drink under on-image 'trying Dunkin's $6 Meal Deal' text.","bounds":null,"limitations":"Only this still was inspected; app linkage and purchase behavior are not visible."},
+  "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a": {"method":"Original MP4 frame inspection with Video Understanding; audio not inspected","observation":"The Starbucks Rewards clip shows an app order screen at 0.00s; at 2.00s on-screen text says 'Order in the app & pay your way'. At 4.00s and 6.00s three holiday drinks appear under 'Pay with cash, card or the app'; at 8.00s drinks and a cookie appear under 'Whatever you use, earn Rewards'. An on-screen '[HAPPY MUSIC]' label appears, but audio was not heard.","bounds":[0.0,8.0],"frame_timestamps_seconds":[0.0,2.0,4.0,6.0,8.0],"duration_seconds":10.005,"limitations":"Five sampled frames only; audio was not requested, so the music label is visual text and not an auditory observation."},
+  "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2": {"method":"Original JPEG viewed with local image viewer","observation":"A Target product still shows two small white stem-style wireless earbuds on a white background. No over-ear headphone or 'AirPods Max' text is visible.","bounds":null,"limitations":"The filename suggests AirPods Max, but the visible product is a different form factor; product identity was not independently verified."},
+  "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449": {"method":"Original JPEG viewed with local image viewer","observation":"An Anker-branded vertical still shows a close-up of an ear with a dark clip-style earbud; fine product details are partly obscured by the close crop.","bounds":null,"limitations":"Only the still was inspected; comfort and sound quality are not visible."},
+  "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5": {"method":"Original JPEG viewed with local image viewer","observation":"A Target holiday still shows three Apple phones, a small keyboard or tablet accessory and a circular tracker-like item beneath 'Give the gift of whoa!'.","bounds":null,"limitations":"Only visible product shapes and copy are reported; exact models and price were not verified."},
+  "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f": {"method":"Original JPEG viewed with local image viewer","observation":"A Ford Pro still shows an orange Ranger plug-in hybrid truck and the call 'DO MORE. BOOK A 72HR TEST DRIVE.'","bounds":null,"limitations":"Only the still was inspected; an attended test drive is not depicted."},
+  "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279": {"method":"Original JPEG viewed with local image viewer","observation":"A red Lindt holiday still shows a decorated tree and gifts under 'Chocolate Gifts Delivered to your Door'.","bounds":null,"limitations":"Delivery completion and timing are not established by the image."},
+  "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d": {"method":"Original JPEG viewed with local image viewer","observation":"An IKEA still shows a partly tipped dresser with open drawers and a woman beside it under 'Anchoring furniture keeps homes safer'.","bounds":null,"limitations":"The safety message is on-image text; actual anchoring setup or injury outcome was not verified."},
+  "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411": {"method":"Original JPEG viewed with local image viewer","observation":"A Gong Cha Vietnam preview still shows three pale mint-colored drinks, cookies, mint leaves and ornaments under large 'Mint' text.","bounds":null,"limitations":"Only this preview still was inspected; ingredients and sales are not verified."},
+  "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68": {"method":"Original JPEG viewed with local image viewer","observation":"An Anker-branded preview still shows a person holding a dark clip-style earbud near the camera; on-image text begins 'The Anker'.","bounds":null,"limitations":"Call clarity cannot be inferred from a still; no audio was inspected."},
+  "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c": {"method":"Original JPEG viewed with local image viewer","observation":"A Meesho product still shows a cluster of gold and purple balloons against a light background; there is no visible returning-shopper offer text.","bounds":null,"limitations":"Only the still was inspected; the filename does not prove an offer or shopper status."},
+  "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7": {"method":"Original JPEG viewed with local image viewer","observation":"A Google Pixel preview still shows a dark watch-like screen with colored light dots and an on-screen message bubble reading 'You're glowing'.","bounds":null,"limitations":"Only this still was inspected; messaging feature behavior is not established."}
+}
